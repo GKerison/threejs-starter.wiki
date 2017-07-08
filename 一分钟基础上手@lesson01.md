@@ -66,6 +66,3 @@ camera.position.z = 5;
 
 ## 3. 运作流程图
 ![运作流程图](http://davidscottlyons.com/threejs/presentations/frontporch14/images/node-map.png)
-
-## 4. 全部代码
-[Code In Here](https://github.com/GKerison/threejs-starter/tree/master/lesson01)
